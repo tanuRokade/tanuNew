@@ -1,0 +1,22 @@
+<template>
+    <lightning-layout horizontal-align="center" multiple-rows="">
+        <lightning-layout-item size="12">
+            <c-child-refs lwc:ref="ref1"></c-child-refs>
+        </lightning-layout-item>
+        <lightning-layout-item size="12">
+            <c-child-refs first-name="AA" last-name="BB" lwc:ref="ref2"></c-child-refs>
+        </lightning-layout-item>
+        <lightning-layout-item size="12" class="slds-hide">
+            <c-child-refs first-name="CC" last-name="DD" lwc:ref="ref3"></c-child-refs>
+        </lightning-layout-item>
+        <lightning-layout-item size="12">
+            <lightning-input lwc:ref="ref4"></lightning-input>
+        </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout horizontal-align="center" class="slds-m-top_medium">
+        <lightning-layout-item>
+            <lightning-button label="get Values" onclick={getValues} variant="brand"></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

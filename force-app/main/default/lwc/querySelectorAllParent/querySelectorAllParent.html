@@ -1,0 +1,19 @@
+<template>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item>
+            <c-query-selector-all-child class="callChild"></c-query-selector-all-child>
+        </lightning-layout-item>
+        <lightning-layout-item>
+            <c-query-selector-all-child first-name="AA" last-name="BB"></c-query-selector-all-child>
+        </lightning-layout-item>
+        <lightning-layout-item>
+            <c-query-selector-all-child first-name="CC" last-name="DD"></c-query-selector-all-child>
+        </lightning-layout-item>
+    </lightning-layout>
+
+    <lightning-layout horizontal-align="center" class="slds-m-top_medium">
+        <lightning-layout-item>
+            <lightning-button label="get Values" onclick={getValues} variant="brand"></lightning-button>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

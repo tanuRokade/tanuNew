@@ -1,0 +1,19 @@
+<template>
+  
+    <lightning-layout horizontal-align="center" >
+        <lightning-layout-item size="6" class="slds-box">
+         
+            <lightning-layout class="slds-m-top_medium" >
+                <lightning-layout-item size="12" class="slds-box">
+                  <lightning-combobox options={language} placeholder="Select a language" onchange={handleLanguage}></lightning-combobox>
+                </lightning-layout-item>
+            </lightning-layout>
+
+            <lightning-layout class="slds-m-top_medium">
+                <lightning-layout-item size="12">
+                  {greetingValue}
+                </lightning-layout-item>
+            </lightning-layout>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

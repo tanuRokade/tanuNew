@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Greeting</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Greeting</shortDescription>
+        <value>Hi ! Good Afternoon</value>
+    </labels>
+    <labels>
+        <fullName>Spinar_Name</fullName>
+        <categories>English</categories>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Spinar Name</shortDescription>
+        <value>Loading...</value>
+    </labels>
+</CustomLabels>

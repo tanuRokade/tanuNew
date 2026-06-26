@@ -1,0 +1,34 @@
+<template>
+    <lightning-layout horizontal-align="center">
+        <lightning-layout-item size="8" class="slds-box">
+
+            <lightning-layout horizontal-align="spread">
+                <lightning-layout-item size="4">
+                  <lightning-input placeholder="First Name" lwc:ref="firstName"></lightning-input>
+                </lightning-layout-item>          
+                <lightning-layout-item size="2">
+                    <lightning-input placeholder="Middle Name" lwc:ref="middleName"></lightning-input>
+                </lightning-layout-item>
+                <lightning-layout-item size="4">
+                    <lightning-input placeholder="Last Name" lwc:ref="lastName"></lightning-input>
+                </lightning-layout-item>
+            </lightning-layout>
+
+            <lightning-layout class="slds-m-top_medium" horizontal-align="spread">
+                <lightning-layout-item size="4">
+                   <lightning-input placeholder="Phone" lwc:ref="phone"></lightning-input>
+                </lightning-layout-item>
+                <lightning-layout-item size="4">
+                  <lightning-input placeholder="Email" lwc:ref="email"></lightning-input>
+                </lightning-layout-item>
+            </lightning-layout>
+
+            <lightning-layout horizontal-align="center" class="slds-m-top_large">
+                <lightning-layout-item>
+                    <lightning-button variant="brand" label="Submit" onclick={handleButton}></lightning-button>
+                </lightning-layout-item>
+            </lightning-layout>
+
+        </lightning-layout-item>
+    </lightning-layout>
+</template>

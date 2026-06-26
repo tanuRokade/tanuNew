@@ -1,0 +1,11 @@
+<template>
+    <lightning-layout horizontal-align="center" class="slds-m-top_large">
+        <lightning-layout-item  size="4">
+          <lightning-carousel>
+            <template  for:each={images} for:item="image">
+                <lightning-carousel-image src={image} key={image}></lightning-carousel-image>
+            </template>
+          </lightning-carousel>
+        </lightning-layout-item>
+    </lightning-layout>
+</template>
